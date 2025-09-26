@@ -1,0 +1,17 @@
+.header {
+
+  padding: 1rem;
+  background-color: black;
+  border: 1px solid grey;
+  position: relative;
+  top: 0;
+  left: 0;
+  text-align: center;
+}
+.header h1 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: bold;
+  color: white;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
